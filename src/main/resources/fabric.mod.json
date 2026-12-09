@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "onlyblur",
+  "version": "${version}",
+  "name": "OnlyBlur",
+  "description": "Motion blur for vanilla OpenGL and VulkanMod.",
+  "authors": ["HitsOnly"],
+  "icon": "assets/onlyblur/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.onlyblur.OnlyBlurClient"] },
+  "accessWidener": "onlyblur.accesswidener",
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" }
+}
